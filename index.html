@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- Additional SEO -->
+  <meta name="theme-color" content="#2563eb">
+  <meta name="msapplication-TileColor" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://ajax.googleapis.com">
+  <link rel="preconnect" href="https://documentcloud.adobe.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <!-- TODO: Replace with your paper title and authors -->
+  <title>EventSTU</title>
+   
+  <!-- Critical CSS - Load synchronously -->
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  
+  <!-- Non-critical CSS - Load asynchronously -->
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  
+  <!-- Fallback for browsers that don't support preload -->
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+  
+  <!-- Fonts - Optimized loading -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Defer non-critical JavaScript -->
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+  
+</head>
+<body>
+
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container" style="max-width: 1900px;">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <!-- TODO: Replace with your paper title -->
+            <!-- <h1 class="title is-1 publication-title">EventSTU: Event-Guided Efficient Spatio-Temporal Understanding<br>for Video Large Language Models</h1> -->
+            <h1 class="title is-1 publication-title">
+              <!-- 图标开始：我添加了 style 来调整大小和对齐 -->
+              <svg viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" style="width: 1.2em; height: 1.2em; vertical-align: bottom; margin-right: 10px;">
+                <path d="M66.214549 644.271258a446.392872 330.660646 0 1 0 892.785744 0 446.392872 330.660646 0 1 0-892.785744 0Z" fill="#FFCC9C"></path>
+                <path d="M615.485622 528.537032H409.74122L49.688517 677.335323c51.4361 181.864355 222.890435 181.864355 274.326536 181.864355s137.162268 82.666161 188.598368 82.666162 137.162268-82.666161 188.598369-82.666162c51.4361 0 222.890435 0 274.326535-181.864355l-360.052703-148.798291z" fill="#FFEBD2"></path>
+                <path d="M314.219034 561.603097v181.864355c98.776193-32.926064 153.8383 50.720099 179.696351 120.350235 6.372012 17.158034 31.028061 17.158034 37.400073 0 25.858051-69.630136 80.920158-153.276299 179.696351-120.350235v-181.864355H314.219034z" fill="#CFBAA4"></path>
+                <path d="M16.616452 545.073065a264.528517 198.396387 90 1 0 396.792775 0 264.528517 198.396387 90 1 0-396.792775 0Z" fill="#DC9B5A"></path>
+                <path d="M222.388854 769.923504c-106.834209-24.340048-167.130326-159.548312-134.674263-301.99259 18.976037-83.284163 65.532128-150.360294 122.220239-187.046365-107.198209 3.632007-193.310378 120.382235-193.310378 264.186516 0 146.094285 88.824173 264.528517 198.396388 264.528516 47.044092 0 90.196176-21.938043 124.204243-58.420114-36.852072 20.22404-77.252151 27.764054-116.836229 18.744037z" fill="#9F8976"></path>
+                <path d="M611.805615 545.073065a264.528517 198.396387 90 1 0 396.792775 0 264.528517 198.396387 90 1 0-396.792775 0Z" fill="#DC9B5A"></path>
+                <path d="M802.841988 769.923504c106.834209-24.340048 167.130326-159.548312 134.674263-301.99259-18.976037-83.284163-65.532128-150.360294-122.220239-187.046365 107.198209 3.632007 193.310378 120.382235 193.310378 264.186516 0 146.094285-88.824173 264.528517-198.396388 264.528516-47.044092 0-90.196176-21.938043-124.204242-58.420114 36.850072 20.22404 77.250151 27.764054 116.836228 18.744037z" fill="#9F8976"></path>
+                <path d="M760.603906 594.671161m-99.198194 0a99.198194 99.198194 0 1 0 198.396387 0 99.198194 99.198194 0 1 0-198.396387 0Z" fill="#FFCE56"></path>
+                <path d="M760.603906 594.671161m-49.600097 0a49.600097 49.600097 0 1 0 99.200193 0 49.600097 49.600097 0 1 0-99.200193 0Z" fill="#464655"></path>
+                <path d="M264.610937 594.671161m-99.198194 0a99.198194 99.198194 0 1 0 198.396388 0 99.198194 99.198194 0 1 0-198.396388 0Z" fill="#FFCE56"></path>
+                <path d="M562.213518 743.467452c0-27.394054-22.206043-49.600097-49.600097-49.600097-27.394054 0-49.600097 22.206043-49.600097 49.600097 0 0 28.932057 165.330323 49.600097 165.330323 20.66604 0 49.600097-165.330323 49.600097-165.330323z" fill="#464655"></path>
+                <path d="M264.610937 594.671161m-49.600097 0a49.600097 49.600097 0 1 0 99.200194 0 49.600097 49.600097 0 1 0-99.200194 0Z" fill="#464655"></path>
+                <path d="M512.613421 183.628359c-101.704199 0-216.180422 11.052022-332.198649 47.380092 14.408028 25.36805 26.140051 56.814111 34.606068 99.134194C248.086905 495.472968 446.483292 660.801291 512.615421 660.801291s264.528517-165.328323 297.594581-330.658646c8.464017-42.320083 20.196039-73.764144 34.606068-99.134194-116.022227-36.328071-230.49645-47.380093-332.202649-47.380092z" fill="#9F8976"></path>
+                <path d="M0.09042 49.080096c-1.794004-2.094004 22.636044 289.250565 115.732226 363.72671 46.486091 37.188073 108.660212 58.692115 180.636353 82.154161-38.722076-50.372098-69.992137-107.58821-81.438159-164.820322C181.954775 164.810322 99.288614 164.810322 0.09042 49.080096zM1023.91042 49.080096c-73.706144 85.990168-137.210268 108.432212-179.09835 181.928355-14.408028 25.36805-26.140051 56.814111-34.606068 99.134194-11.404022 57.020111-42.478083 114.038223-81.004158 164.276321 71.268139-23.250045 132.850259-44.710087 178.97435-81.61216 93.100182-74.478145 117.52823-365.820714 115.734226-363.72671z" fill="#726765"></path>
+              </svg>
+              <!-- 图标结束 -->
+              EventSTU: Event-Guided Efficient Spatio-Temporal Understanding<br>for Video Large Language Models
+            </h1>
+            <div class="is-size-5 publication-authors">
+              <!-- TODO: Replace with your paper authors and their personal links -->
+              <span class="author-block">
+                <a href="https://scholar.google.com/citations?user=LMZAI4gAAAAJ&hl=zh-CN" target="_blank">Wenhao Xu</a>,</span>
+              <span class="author-block">
+                <a href="https://scholar.google.com/citations?hl=zh-CN&user=6lIHNyMAAAAJ" target="_blank">Xin Dong</a>,</span>
+              <span class="author-block">
+                <a href="https://scholar.google.com/citations?hl=zh-CN&user=hcIuWuIAAAAJ" target="_blank">Yue Li</a>,</span>
+              <span class="author-block">
+                <a href="https://scholar.google.com/citations?hl=zh-CN&user=ctAEHagAAAAJ" target="_blank">Haoyuan Shi</a>,</span>
+              <span class="author-block">
+                <a href="https://scholar.google.com/citations?hl=zh-CN&user=Snl0HPEAAAAJ" target="_blank">Zhiwei Xiong</a>,</span>
+
+                  </div>
+
+                  <div class="is-size-5 publication-authors">
+                    <!-- TODO: Replace with your institution and conference/journal info -->
+                    <span class="author-block">University of Science and Technology of China</span>
+                  </div>
+
+                  <!-- Paper Button -->
+                  <span class="link-block">
+                    <a href="#" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <!-- 你的 Paper SVG 图标 -->
+                        <svg viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" style="width: 1.1em; height: 1.1em; fill: currentColor;">
+                          <path d="M341.375 240.125h159.375c15.28125 0 27.65625 12.375 27.65625 27.65625S516.03125 295.4375 500.75 295.4375H341.375c-15.28125 0-27.65625-12.375-27.65625-27.65625S326.09375 240.125 341.375 240.125z"></path>
+                          <path d="M450.125 270.125v111.5625c0 15.28125-12.375 27.65625-27.65625 27.65625S394.8125 396.96875 394.8125 381.6875V270.125c0-15.28125 12.375-27.65625 27.65625-27.65625S450.125 254.84375 450.125 270.125zM335.28125 502.625h362.8125c11.90625 0 21.5625 9.65625 21.5625 21.5625s-9.65625 21.5625-21.5625 21.5625h-362.8125c-11.90625 0-21.5625-9.65625-21.5625-21.5625s9.65625-21.5625 21.5625-21.5625z m190.3125-114.375h171.5625c11.90625 0 21.5625 9.65625 21.5625 21.5625s-9.65625 21.5625-21.5625 21.5625h-171.5625c-11.90625 0-21.5625-9.65625-21.5625-21.5625s9.65625-21.5625 21.5625-21.5625z m-190.3125 235.3125h362.8125c11.90625 0 21.5625 9.65625 21.5625 21.5625s-9.65625 21.5625-21.5625 21.5625h-362.8125c-11.90625 0-21.5625-9.65625-21.5625-21.5625s9.65625-21.5625 21.5625-21.5625z m0 120h258.75c11.90625 0 21.5625 9.65625 21.5625 21.5625s-9.65625 21.5625-21.5625 21.5625h-258.75c-11.90625 0-21.5625-9.65625-21.5625-21.5625s9.65625-21.5625 21.5625-21.5625z m492.1875-428.8125h-187.5c-26.90625 0-48.75-21.84375-48.75-48.75V95.75h43.125v170.25c0 3.09375 2.53125 5.625 5.625 5.625h187.5v43.125z"></path>
+                          <path d="M792.78125 924.5h-552.1875c-27.375 0-49.6875-22.3125-49.6875-49.6875V130.4375c0-27.375 22.3125-49.6875 49.6875-49.6875h38.4375c11.90625 0 21.5625 9.65625 21.5625 21.5625s-9.65625 21.5625-21.5625 21.5625h-38.4375c-3.65625 0-6.5625 2.90625-6.5625 6.5625v744.375c0 3.65625 2.90625 6.5625 6.5625 6.5625h552.1875c3.65625 0 6.5625-2.90625 6.5625-6.5625V289.34375L610.25 123.875H438.40625c-11.90625 0-21.5625-9.65625-21.5625-21.5625s9.65625-21.5625 21.5625-21.5625h180c5.25 0 10.3125 1.875 14.15625 5.34375l202.5 177.1875c4.6875 4.125 7.40625 10.03125 7.40625 16.21875v595.3125c0 27.375-22.3125 49.6875-49.6875 49.6875zM381.125 123.875h-36.5625c-11.90625 0-21.5625-9.65625-21.5625-21.5625s9.65625-21.5625 21.5625-21.5625h36.5625c11.90625 0 21.5625 9.65625 21.5625 21.5625s-9.65625 21.5625-21.5625 21.5625z"></path>
+                        </svg>
+                      </span>
+                      <span>Paper</span>
+                    </a>
+                  </span>
+
+                  <!-- Code Button -->
+                  <span class="link-block">
+                    <a href="#" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                        <!-- 你的 Code/GitHub SVG 图标 -->
+                        <svg viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" style="width: 1.1em; height: 1.1em; fill: currentColor;">
+                          <path d="M64 512c0 195.2 124.8 361.6 300.8 422.4 22.4 6.4 19.2-9.6 19.2-22.4v-76.8c-134.4 16-140.8-73.6-150.4-89.6-19.2-32-60.8-38.4-48-54.4 32-16 64 3.2 99.2 57.6 25.6 38.4 76.8 32 105.6 25.6 6.4-22.4 19.2-44.8 35.2-60.8-144-22.4-201.6-108.8-201.6-211.2 0-48 16-96 48-131.2-22.4-60.8 0-115.2 3.2-121.6 57.6-6.4 118.4 41.6 124.8 44.8 32-9.6 70.4-12.8 112-12.8 41.6 0 80 6.4 112 12.8 12.8-9.6 67.2-48 121.6-44.8 3.2 6.4 25.6 57.6 6.4 118.4 32 38.4 48 83.2 48 131.2 0 102.4-57.6 188.8-201.6 214.4 22.4 22.4 38.4 54.4 38.4 92.8v112c0 9.6 0 19.2 16 19.2C832 876.8 960 710.4 960 512c0-246.4-201.6-448-448-448S64 265.6 64 512z"></path>
+                        </svg>
+                      </span>
+                      <span>Code</span>
+                    </a>
+                  </span>
+
+                  <!-- Benchmark Button with Custom SVG Icon -->
+                  <span class="link-block">
+                    <a href="#" class="external-link button is-normal is-rounded is-dark">
+                      <span class="icon">
+                          <!-- 你的 SVG 图标 -->
+                          <svg viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" style="width: 1.1em; height: 1.1em; fill: currentColor;">
+                              <path d="M512 64C323.2 64 120 120.96 120 246.016l0 531.968C120 902.976 323.2 960 512 960s392-57.024 392-182.016L904 246.016C904 120.96 700.736 64 512 64zM848 777.984c0 69.568-150.464 126.016-336 126.016s-336-56.448-336-126.016l0-104.64c57.856 59.648 197.376 90.624 336 90.624s278.144-30.976 336-90.624L848 777.984zM848 609.984l-0.128 0c0 0.256 0.128 0.64 0.128 0.896 0 69.12-150.464 125.12-336 125.12s-336-56-336-125.12c0-0.256 0.128-0.64 0.128-0.896L176 609.984 176 505.344C233.856 564.992 373.376 595.968 512 595.968s278.144-30.976 336-90.624L848 609.984zM848 441.984l-0.128 0c0 0.256 0.128 0.64 0.128 0.896C848 512 697.536 568 512 568S176 512 176 442.88c0-0.256 0.128-0.64 0.128-0.896L176 441.984 176 345.792C249.344 401.664 383.872 428.032 512 428.032s262.656-26.304 336-82.176L848 441.984zM512 371.968c-185.536 0-336-56.448-336-126.016 0-69.632 150.464-126.016 336-126.016s336 56.384 336 126.016C848 315.584 697.536 371.968 512 371.968zM764.032 764.032c15.488 0 28.032 12.48 28.032 28.032s-12.48 28.032-28.032 28.032S736 807.488 736 792 748.48 764.032 764.032 764.032zM764.032 595.968c15.488 0 28.032 12.48 28.032 28.032s-12.48 28.032-28.032 28.032S736 639.488 736 624 748.48 595.968 764.032 595.968zM764.032 428.032c15.488 0 28.032 12.48 28.032 28.032s-12.48 28.032-28.032 28.032S736 471.488 736 456 748.48 428.032 764.032 428.032z"></path>
+                          </svg>
+                      </span>
+                      <span>Benchmark</span>
+                    </a>
+                  </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Teaser Image -->
+<section class="hero teaser">
+  <!-- 修改 1: 这里用 style="max-width: ..." 来完全控制宽度 -->
+  <div class="container" style="max-width: 1500px;">
+    <div class="hero-body">
+      <!-- Image -->
+      <img src="static\images\Teaser3.svg" alt="EventSTU Method Overview" style="width: 100%;">
+      
+      <!-- Caption -->
+      <!-- 修改 2: 建议用 content class 替代 subtitle，对于长文本更易读。
+           has-text-justified 让两端对齐，看起来更像论文排版 -->
+      <div class="content has-text-justified" style="margin-top: 15px;">
+        <p>
+          <!-- 修改 3: 使用 <b> 标签代替 \textbf -->
+          <b>Left:</b> 
+          Our key innovation is the dual exploitation of events: leveraging their change-triggered property to eliminate redundant frames, and utilizing their inherent visual saliency to prune less important tokens. Notably, our framework can be driven by either real-world events or simulated events.
+          <b>Right:</b>
+          Our framework breaks the conventional efficiency-performance trade-off, reducing FLOPs by 66.7% yet still outperforming the original model. This holds true whether using token pruning alone or combined with keyframe sampling.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End teaser image -->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <!-- TODO: Replace with your paper abstract -->
+          <p>
+            Video large language models have demonstrated strong video understanding capabilities but suffer from high inference costs due to the massive number of tokens in long videos. Inspired by event-based vision, we propose an event-guided, training-free framework for efficient spatio-temporal understanding, named EventSTU. In the temporal domain, we design a coarse-to-fine keyframe sampling algorithm that exploits the change-triggered property of event cameras to eliminate redundant frames. In the spatial domain, we design an adaptive token pruning algorithm that leverages the visual saliency of events as a zero-cost prior to guide spatial reduction. From a holistic spatio-temporal perspective, we further integrate question relevance from keyframe sampling to adaptively allocate token pruning budgets. To facilitate evaluation, we construct EventBench, the first event-inclusive, human-annotated multimodal benchmark that covers diverse real-world scenarios. Beyond physical event cameras, EventSTU also supports general video understanding using simulated events. Comprehensive experiments show that EventSTU achieves 3.01× FLOPs reduction and 3.10× prefilling speedup over the strongest baseline while still improving performance.          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+
+<!-- Benchmark Image Section -->
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <!-- 这里设置了 max-width: 1500px -->
+    <div class="container" style="max-width: 1200px;">
+      
+      <h2 class="title is-3 has-text-centered">EventBench Statistics</h2>
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <!-- 图片 -->
+          <img src="static\images\Bench3.svg" alt="EventBench Details" style="width: 100%;"/>
+          
+          <!-- Caption -->
+          <div class="content has-text-centered" style="margin-top: 16px;">
+            <p>
+              <b>Top:</b> A sunburt and toy example of EventBench. 
+              <b>Bottom:</b> Statistics of EventBench including the distributions of video lengths and capture platforms.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Benchmark Image Section -->
+
+
+<!-- Benchmark Image Section -->
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <!-- 这里设置了 max-width: 1500px -->
+    <div class="container" style="max-width: 1200px;">
+      
+      <h2 class="title is-3 has-text-centered">Task Examples</h2>
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <!-- 图片 -->
+          <img src="static\images\Supp_Benchmark2.svg" alt="EventBench Details" style="width: 100%;"/>
+          <img src="static\images\Supp_Benchmark3.svg" alt="EventBench Details" style="width: 100%;"/>
+          <img src="static\images\Supp_Benchmark4.svg" alt="EventBench Details" style="width: 100%;"/>
+          
+          <!-- Caption -->
+          <div class="content has-text-justified" style="margin-top: 15px;">
+            <p>
+              <b>Visualization on EventBench.</b> 
+              Random examples from counting, ordering, action recognition, action prediction, action retrospection, object recognition, object attribute, and object location task are shown. 
+              Ground-truth answers are <b>bolded</b>, while 
+              <!-- 黄色文字，建议加粗以提高阅读性 -->
+              <span style="color: #FFC000;"><b>yellow</b></span> 
+              and 
+              <!-- 绿色文字 -->
+              <span style="color: #00B050;"><b>green</b></span> 
+              boxes highlight visual content relevant to the questions. (Zoom in for best view)
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Benchmark Image Section -->
+
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <!-- 这里设置了 max-width: 1500px -->
+    <div class="container" style="max-width: 1500px;">
+      
+      <h2 class="title is-3 has-text-centered">Event-Guided Video Understanding</h2>
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <!-- 图片 -->
+          <img src="static\images\Main2.svg" alt="EventBench Details" style="width: 100%;"/>
+          
+          <!-- Caption -->
+          <div class="content has-text-centered" style="margin-top: 16px;">
+            <p>
+              <b>Overview of EventSTU.</b> It processes long videos through a sequential, multi-stage pipeline. First, coarse-to-fine sampling efficiently filters redundant frames based on event density and retrieves question-relevant keyframes. Subsequently, physics-aware pruning selects tokens with high event saliency, while semantic-aware pruning further distills them to the most semantically crucial tokens using attention scores. This entire process culminates in a compact yet semantically dense visual representation, tailored for LLM inference.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <!-- 这里设置了 max-width: 1500px -->
+    <div class="container" style="max-width: 1200px;">
+      
+      <h2 class="title is-3 has-text-centered">Qualitative Comparisons</h2>
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full">
+          <!-- 图片 -->
+          <img src="static\images\Visualization2.svg" alt="EventBench Details" style="width: 100%;"/>
+          <img src="static\images\Supp_Visualization2.svg" alt="EventBench Details" style="width: 100%;"/>
+          
+          <!-- Caption -->
+          <div class="content has-text-centered" style="margin-top: 16px;">
+            <p>
+              <b>Visual comparisons.</b> "LLaVA-OV" represents the original model without our method. It uses uniform sampling and misses the keyframes. In contrast, our method captures all keyframes and prunes uninformative areas.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
+  title={Your Paper Title Here},
+  author={First Author and Second Author and Third Author},
+  journal={Conference/Journal Name},
+  year={2024},
+  url={https://your-domain.com/your-project-page}
+}</code></pre>
+    </div>
+</section> -->
+
+
+  <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
